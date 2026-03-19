@@ -1,0 +1,7 @@
+AES-128 CBC Encryption and Decryption Demo
+---------------------------------------------
+Enter a plaintext message: Original Message: OpenAI AES demo
+AES Key (base64): urlnogJNZSieRprh/e7FjA==
+IV (base64): uxdJyO8IDdsnlIXhf90VRA==
+Ciphertext (base64): qEaOzPvI7P4gkZbMUc6JOw==
+Decrypted Message: OpenAI AES demo
